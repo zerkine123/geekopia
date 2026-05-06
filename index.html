@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color by Numbers — Geekopia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Geekopia</a>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <h1>Color by Numbers</h1>
+      <p>Turn any image into a stunning color-by-numbers grid inside Canva. Squares, triangles, or hexagons — your choice.</p>
+      <a href="#canva-link" class="cta-btn">Get it on Canva</a>
+    </div>
+  </header>
+
+  <!-- Mock Screenshot -->
+  <section class="mock-section">
+    <div class="container">
+      <div class="browser-mockup">
+        <div class="browser-bar">
+          <span class="browser-dot red"></span>
+          <span class="browser-dot yellow"></span>
+          <span class="browser-dot green"></span>
+          <div class="browser-url">canva.com/apps/color-by-numbers</div>
+        </div>
+        <div class="mock-content">
+          <div class="grid-mock">
+            <!-- Row 1 -->
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <!-- Row 2 -->
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <!-- Row 3 -->
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <!-- Row 4 -->
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <!-- Row 5 -->
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ffe66d;">3</div>
+            <!-- Row 6 -->
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#4ecdc4;">2</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#ff6b6b;">1</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+            <div class="grid-cell" style="background:#1a535c;">4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Features</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7d2ae8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1"/>
+              <path d="M3 14l4-4 3 3 5-5"/>
+              <path d="M14 14l7 7"/>
+              <path d="M14 21l7-7"/>
+            </svg>
+          </div>
+          <h3>3 Grid Shapes</h3>
+          <p>Choose from square, triangle, or hexagon cells to match your design style perfectly.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7d2ae8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="12" r="3" fill="#7d2ae8"/>
+              <circle cx="7" cy="7" r="2" fill="#00c4cc"/>
+              <circle cx="17" cy="17" r="2" fill="#00c4cc"/>
+              <circle cx="17" cy="7" r="2" fill="#00c4cc"/>
+            </svg>
+          </div>
+          <h3>Smart Color Extraction</h3>
+          <p>Automatically extracts dominant colors from your image and assigns them to the grid.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7d2ae8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              <path d="M2 2l7.586 7.586"/>
+              <circle cx="11" cy="11" r="2"/>
+            </svg>
+          </div>
+          <h3>Add Directly to Design</h3>
+          <p>Seamlessly insert your generated grid straight into your Canva design with one click.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section" style="background: var(--card-bg);">
+    <div class="container">
+      <h2 class="section-title">How It Works</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Upload your image</h3>
+          <p>Pick any image from your device and load it into the app.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Customize the grid</h3>
+          <p>Select your shape, adjust density, and fine-tune colors.</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Add to your Canva design</h3>
+          <p>Click to insert the finished grid directly into your project.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+      <p class="footer-copy">&copy; 2026 Geekopia. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
